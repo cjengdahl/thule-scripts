@@ -36,7 +36,7 @@ if __name__ == "__main__":
 
   cwd = os.getcwd()
   if len(sys.argv) > 2:
-    print("usage: python example.py <relative path to root dir>")
+    print("usage: python json_to_yaml.py <relative path to root dir>")
     exit(1)
 
   rel_path = sys.argv[1]
