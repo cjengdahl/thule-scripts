@@ -42,6 +42,6 @@ if __name__ == "__main__":
   rel_path = sys.argv[1]
   abs_path = os.path.join(cwd, rel_path)
 
-  converter = RecycleDailyLogs()
+  cleanup = RecycleDailyLogs()
   walker = Walker()
-  walker.accept(abs_path, converter)
+  walker.accept(abs_path, cleanup)

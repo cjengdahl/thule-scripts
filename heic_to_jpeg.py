@@ -32,11 +32,6 @@ class HEICtoJPEG(Actions):
 
 if __name__ == "__main__":
 
-  # todo - clean up
-  # todo - standardize new thule script, create template
-  # update to allow for dest directory easily
-  # document the pattern used by thule
-
   cwd = os.getcwd()
   if len(sys.argv) > 2:
     print("usage: python heic_to_jpeg.py <relative path to root dir>")

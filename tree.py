@@ -1,3 +1,5 @@
+import os
+import sys
 from thule import Walker, Actions
 
 class Tree(Actions):
@@ -9,8 +11,14 @@ class Tree(Actions):
         print('  -- {}'.format(file_name))
 
 if __name__ == "__main__":
-    
-    import os
+
+    cwd = os.getcwd()
+    if len(sys.argv) != 2:
+    print("usage: python tree.py <relative path to root dir>")
+    exit(1)
+
+    rel_path = sys.argv[2]
+    abs_path = os.path.join(cwd, rel_path)
 
     walker = Walker()
-    walker.accept("/Users/coryengdahl/Documents", Tree())
+    walker.accept(abs_path, Tree())
